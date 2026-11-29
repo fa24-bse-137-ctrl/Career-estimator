@@ -1,0 +1,270 @@
+{
+ "model_name": "Logistic Regression",
+ "n_students": 50000,
+ "sklearn_version": "1.9.1",
+ "placement": {
+  "accuracy": 0.8202,
+  "f1": 0.8920042285329873,
+  "roc_auc": 0.810080469123938,
+  "baseline_accuracy": 0.7808
+ },
+ "salary": {
+  "mae_usd": 10141.486129657205,
+  "r2": 0.23401378240192017
+ },
+ "employability": {
+  "mae": 0.8955000358202527,
+  "r2": 0.9980196788043233
+ },
+ "field": {
+  "accuracy": 0.39254610655737704,
+  "baseline_accuracy": 0.16762295081967213
+ },
+ "placement_rate": 0.7808,
+ "avg_salary_placed": 88355.74728483606,
+ "major_fields": {
+  "Artificial Intelligence": [
+   "AI Engineer",
+   "Data Scientist",
+   "Machine Learning Engineer"
+  ],
+  "Business Analytics": [
+   "Business Analyst",
+   "Data Analyst"
+  ],
+  "Computer Science": [
+   "Backend Developer",
+   "Full Stack Developer",
+   "Software Engineer"
+  ],
+  "Cybersecurity": [
+   "Cybersecurity Analyst",
+   "Penetration Tester",
+   "SOC Analyst"
+  ],
+  "Data Science": [
+   "AI Engineer",
+   "Data Analyst",
+   "Data Scientist"
+  ],
+  "Electrical Engineering": [
+   "Automation Engineer",
+   "Embedded Systems Engineer"
+  ],
+  "Information Technology": [
+   "Cloud Engineer",
+   "IT Support Engineer"
+  ],
+  "Software Engineering": [
+   "DevOps Engineer",
+   "Software Engineer"
+  ]
+ },
+ "by_major": {
+  "Artificial Intelligence": 0.8662,
+  "Business Analytics": 0.5905,
+  "Computer Science": 0.7921,
+  "Cybersecurity": 0.7964,
+  "Data Science": 0.8004,
+  "Electrical Engineering": 0.602,
+  "Information Technology": 0.7057,
+  "Software Engineering": 0.8622
+ },
+ "by_internships": {
+  "0": 0.0678,
+  "1": 0.2396,
+  "2": 0.4073,
+  "3": 0.619,
+  "4": 0.8013,
+  "5": 0.9187
+ },
+ "salary_by_field": {
+  "DevOps Engineer": 89743.0,
+  "Machine Learning Engineer": 89488.0,
+  "SOC Analyst": 89425.0,
+  "Data Scientist": 89262.0,
+  "AI Engineer": 89259.0,
+  "Backend Developer": 88866.0,
+  "Software Engineer": 88796.0,
+  "Penetration Tester": 88682.0,
+  "Full Stack Developer": 88595.0,
+  "Cybersecurity Analyst": 88575.0,
+  "Cloud Engineer": 87338.0,
+  "IT Support Engineer": 87299.0,
+  "Data Analyst": 87019.0,
+  "Automation Engineer": 83575.0,
+  "Business Analyst": 83371.0,
+  "Embedded Systems Engineer": 82847.0
+ },
+ "numeric": {
+  "Age": [
+   18.0,
+   30.0,
+   21.0
+  ],
+  "Attendance_Percentage": [
+   50.0,
+   100.0,
+   82.0
+  ],
+  "Study_Hours_Per_Week": [
+   5.0,
+   45.0,
+   21.0
+  ],
+  "CGPA": [
+   2.0,
+   4.0,
+   3.11
+  ],
+  "Programming_Skill": [
+   1.0,
+   10.0,
+   7.0
+  ],
+  "Projects_Completed": [
+   0.0,
+   15.0,
+   9.0
+  ],
+  "Certifications": [
+   0.0,
+   8.0,
+   2.0
+  ],
+  "Hackathons": [
+   0.0,
+   10.0,
+   3.0
+  ],
+  "Internships": [
+   0.0,
+   5.0,
+   4.0
+  ],
+  "Resume_Score": [
+   44.0,
+   100.0,
+   100.0
+  ],
+  "Communication_Skills": [
+   3.0,
+   10.0,
+   9.0
+  ],
+  "Teamwork": [
+   2.0,
+   10.0,
+   7.0
+  ],
+  "Problem_Solving": [
+   1.0,
+   10.0,
+   7.0
+  ],
+  "Interview_Score": [
+   17.0,
+   100.0,
+   78.0
+  ]
+ },
+ "categorical": {
+  "University_Year": [
+   "Freshman",
+   "Junior",
+   "Senior",
+   "Sophomore"
+  ],
+  "Major": [
+   "Artificial Intelligence",
+   "Business Analytics",
+   "Computer Science",
+   "Cybersecurity",
+   "Data Science",
+   "Electrical Engineering",
+   "Information Technology",
+   "Software Engineering"
+  ],
+  "Academic_Performance": [
+   "Average",
+   "Excellent",
+   "Good",
+   "Poor"
+  ],
+  "GitHub_Profile": [
+   "No",
+   "Yes"
+  ],
+  "Leadership_Experience": [
+   "No",
+   "Yes"
+  ],
+  "LinkedIn_Profile": [
+   "No",
+   "Yes"
+  ],
+  "English_Proficiency": [
+   "Advanced",
+   "Basic",
+   "Intermediate"
+  ]
+ },
+ "feature_order": [
+  "Age",
+  "Attendance_Percentage",
+  "Study_Hours_Per_Week",
+  "CGPA",
+  "Programming_Skill",
+  "Projects_Completed",
+  "Certifications",
+  "Hackathons",
+  "Internships",
+  "Resume_Score",
+  "Communication_Skills",
+  "Teamwork",
+  "Problem_Solving",
+  "Interview_Score",
+  "University_Year",
+  "Major",
+  "Academic_Performance",
+  "GitHub_Profile",
+  "Leadership_Experience",
+  "LinkedIn_Profile",
+  "English_Proficiency"
+ ],
+ "num": [
+  "Age",
+  "Attendance_Percentage",
+  "Study_Hours_Per_Week",
+  "CGPA",
+  "Programming_Skill",
+  "Projects_Completed",
+  "Certifications",
+  "Hackathons",
+  "Internships",
+  "Resume_Score",
+  "Communication_Skills",
+  "Teamwork",
+  "Problem_Solving",
+  "Interview_Score"
+ ],
+ "cat": [
+  "University_Year",
+  "Major",
+  "Academic_Performance",
+  "GitHub_Profile",
+  "Leadership_Experience",
+  "LinkedIn_Profile",
+  "English_Proficiency"
+ ],
+ "top_inputs": {
+  "Interview_Score": 0.0138,
+  "Programming_Skill": 0.0119,
+  "Internships": 0.0116,
+  "CGPA": 0.0078,
+  "Projects_Completed": 0.0072,
+  "Problem_Solving": 0.0038,
+  "Communication_Skills": 0.0036,
+  "Certifications": 0.0019
+ }
+}
